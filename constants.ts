@@ -29,7 +29,7 @@ export const PROJECTS: Project[] = [
       "PyPI"
     ],
     "codeUrl": "https://github.com/CloudSnapManage/resolveconverter",
-    "pypiUrl": "https://pypi.org/project/resolveconverter/",
+    "demoUrl": "https://pypi.org/project/resolveconverter/",
     "image": "https://raw.githubusercontent.com/CloudSnapManage/resolveconverter/main/src/resolve_converter/assets/resolve-converter.svg"
   },
 

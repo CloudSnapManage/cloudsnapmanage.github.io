@@ -36,7 +36,7 @@ const Contact: React.FC = () => {
         </div>
 
         <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-white/5 text-sm text-muted">
-          <p>© 2025 Shrijan. All rights reserved.</p>
+          <p>© 2026 Shrijan. All rights reserved.</p>
           <a 
             href="#/admin" 
             className="mt-4 md:mt-0 opacity-20 hover:opacity-100 transition-opacity p-2"
