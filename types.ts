@@ -5,6 +5,8 @@ export interface Project {
   tags: string[];
   codeUrl?: string;
   demoUrl?: string;
+  documentationUrl?: string;
+  pypiUrl?: string;
   status?: string;
   image: string;
 }
