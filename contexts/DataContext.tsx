@@ -1,9 +1,9 @@
 
 import React, { createContext, useContext, useState } from 'react';
 import { Project, CustomSection, HeroData, AdminCredentials } from '../types';
-import { 
-  PROJECTS as INITIAL_PROJECTS, 
-  OTHER_REPOS as INITIAL_REPOS, 
+import {
+  PROJECTS as INITIAL_PROJECTS,
+  OTHER_REPOS as INITIAL_REPOS,
   HERO_CONTENT as INITIAL_HERO,
   CUSTOM_SECTIONS as INITIAL_SECTIONS
 } from '../constants';
@@ -13,7 +13,7 @@ interface DataContextType {
   otherRepos: Project[];
   customSections: CustomSection[];
   heroData: HeroData;
-  
+
   // Auth
   isAuthenticated: boolean;
   currentUser: string;

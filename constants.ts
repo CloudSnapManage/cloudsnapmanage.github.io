@@ -7,7 +7,7 @@ export const HERO_CONTENT: HeroData = {
   "name": "Shrijan Paudel",
   "title": "Available for hire",
   "greeting": "Hi, I'm Shrijan",
-  "bio": "I’m a 17-year-old self-taught developer from Nepal, exploring the world of code with curiosity and creativity. Learning is a journey—and thanks to the rise of AI, it's been an exciting way to transform imagination into reality. I enjoy building projects that feel alive, whether it's tools that make work easier or interfaces that inspire. With AI as my coding partner, I’m constantly experimenting, learning, and shaping ideas into products.",
+  "bio": "I' m a 17-year-old self-taught developer from Nepal, exploring the world of technology. I enjoy building projects, and I'm constantly experimenting, learning, and shaping ideas into products.",
   "image": "https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Me/Me%20(6).jpg"
 };
 
@@ -15,6 +15,25 @@ export const HERO_CONTENT: HeroData = {
 // 🟢 PROJECTS SECTION
 // =================================================================================
 export const PROJECTS: Project[] = [
+    {
+    "title": "Resolve Converter",
+    "description": "A high-performance PyQt6 desktop utility for Linux that solves DaVinci Resolve's free-tier codec limitations. Features seamless bidirectional batch conversion between MP4 (H.264/AAC) and MOV (MJPEG/PCM) with multi-threaded FFmpeg job scheduling, drag-and-drop support, and real-time progress tracking.",
+    "tags": [
+      "Python",
+      "PyQt6",
+      "FFmpeg",
+      "Linux",
+      "Wayland",
+      "Desktop App",
+      "Video Processing",
+      "PyPI"
+    ],
+    "codeUrl": "https://github.com/CloudSnapManage/resolveconverter",
+    "demoUrl": "https://pypi.org/project/resolveconverter/",
+    "image": "https://raw.githubusercontent.com/CloudSnapManage/resolveconverter/main/src/resolve_converter/assets/resolve-converter.svg"
+  },
+
+
   {
     "title": "PyVerse",
     "description": "PyVerse is an immersive 3D interactive journey to master Python. Travel through the Constellation of Code, unlocking nodes from Variables to Advanced Metaprogramming with an AI-powered tutor.",
