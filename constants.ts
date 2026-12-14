@@ -21,7 +21,7 @@ export const PROJECTS: Project[] = [
     tags: ['Python', 'PyQt6', 'FFmpeg', 'Linux', 'Wayland'],
     category: 'Desktop Applications',
     codeUrl: 'https://github.com/CloudSnapManage/resolveconverter',
-    pypiUrl: 'https://pypi.org/project/resolve-converter/',
+    pypiUrl: 'https://pypi.org/project/resolveconverter/',
     image: 'https://raw.githubusercontent.com/CloudSnapManage/resolveconverter/main/src/resolve_converter/assets/resolve-converter.svg'
   },
   {
@@ -39,7 +39,7 @@ export const PROJECTS: Project[] = [
     tags: ['Next.js', 'TypeScript', 'Lexical', 'Tailwind CSS'],
     category: 'Web Applications',
     codeUrl: 'https://github.com/CloudSnapManage/DevLog',
-    demoUrl: 'https://cloudsnapmanage.github.io/DevLog/',
+    demoUrl: 'https://cloudsnapmanage.github.io/DevLog',
     image: 'https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/DevLog.png',
     status: 'Alpha'
   },
@@ -190,7 +190,6 @@ export const TECH_STACK: TechItem[] = [
   { name: 'PostgreSQL', category: 'Databases' },
   { name: 'MongoDB', category: 'Databases' },
   { name: 'SQLite', category: 'Databases' },
-  { name: 'Firebase', category: 'Databases' },
   { name: 'AI API integrations', category: 'AI & Automation' },
   { name: 'Local LLM workflows', category: 'AI & Automation' },
   { name: 'Git', category: 'Tools & Environment' },

@@ -1,10 +1,11 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useData } from '../contexts/DataContext';
 import { ArrowDown, ArrowUpRight, Github, Sparkles } from 'lucide-react';
 
 const Hero: React.FC = () => {
   const { heroData } = useData();
+  const [imageFailed, setImageFailed] = useState(false);
 
   return (
     <section id="home" className="relative overflow-hidden border-b border-white/5">
@@ -55,11 +56,12 @@ const Hero: React.FC = () => {
           className="mx-auto w-full max-w-sm md:max-w-md"
         >
           <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-surface">
-            {heroData.image ? (
+            {heroData.image && !imageFailed ? (
               <img
                 src={heroData.image}
                 alt={heroData.name}
                 className="absolute inset-0 h-full w-full object-cover"
+                onError={() => setImageFailed(true)}
               />
             ) : (
               <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-surface to-black">
