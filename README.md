@@ -1,13 +1,13 @@
-<h1 align="center">Hi 👋, I'm Shrijan Paudel</h1>
-<h3 align="center">I’m a 16-year-old self-taught developer from Nepal</h3>
+<h1 align="center">Shrijan Paudel</h1>
+<h3 align="center">Full-Stack Developer · AI · Linux · Developer Tools</h3>
 
 - 🔭 I’m currently working on [PyVerse](https://cloudsnapmanage.github.io/PyVerse/) and  [SendOver](https://cloudsnapmanage.github.io/SendOver/)
 
-- 🌱 I’m currently learning **JavaScript, TypeScript, React, Next.js, Node.js, Express, Python, Django, PostgreSQL, MongoDB, Prisma, GraphQL, Docker, Git.**
+- 🧰 I work with JavaScript, TypeScript, React, Next.js, Node.js, Express, Python, REST APIs, and databases.
 
 - 👨‍💻 All of my projects are available at [https://cloudsnapmanage.github.io](https://cloudsnapmanage.github.io)
 
-- ⚡ Fun fact **thanks to the rise of AI, it's been an exciting way to transform imagination into reality. I enjoy building projects that feel alive, whether it's tools that make work easier or interfaces that inspire. With AI as my coding partner, I’m constantly experimenting, learning, and shaping ideas into products. You could call me a “vibe coder”.**
+- 🔍 I’m interested in AI-assisted development, local AI workflows, Linux—especially Arch-based systems and Omarchy—open source, and practical developer tools.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">

@@ -1,10 +1,11 @@
 import React, { useState, useEffect } from 'react';
+import { MotionConfig } from 'framer-motion';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import TechStack from './components/TechStack';
 import Projects from './components/Projects';
+import OpenSource from './components/OpenSource';
 import Contact from './components/Contact';
-import StarField from './components/StarField';
 import AdminPanel from './components/AdminPanel';
 import { DataProvider } from './contexts/DataContext';
 
@@ -64,19 +65,18 @@ const AppContent: React.FC = () => {
   }
 
   return (
-    <div className="min-h-screen bg-background text-text selection:bg-primary/30 selection:text-white relative">
-      <StarField />
-      
-      <div className="relative z-10">
+    <MotionConfig reducedMotion="user">
+      <div className="min-h-screen bg-background text-text selection:bg-primary/30 selection:text-white">
         <Navbar />
         <main>
           <Hero />
-          <TechStack />
           <Projects />
+          <OpenSource />
+          <TechStack />
         </main>
         <Contact />
       </div>
-    </div>
+    </MotionConfig>
   );
 };
 

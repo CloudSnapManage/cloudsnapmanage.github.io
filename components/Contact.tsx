@@ -1,48 +1,52 @@
 import React from 'react';
-import { Mail, Github, Lock } from 'lucide-react';
+import { Github, Lock, Mail } from 'lucide-react';
 
 const Contact: React.FC = () => {
   return (
-    <footer id="contact" className="bg-background pt-24 pb-12 border-t border-white/5">
-      <div className="container mx-auto px-6">
-        <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-10 mb-20">
-          <div className="max-w-xl">
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-              Let's build something <span className="text-primary">amazing</span> together.
+    <footer id="contact" className="border-t border-white/10 bg-background py-16 sm:py-20">
+      <div className="container mx-auto max-w-7xl px-6">
+        <div className="flex flex-col gap-8 pb-12 md:flex-row md:items-end md:justify-between">
+          <div className="max-w-2xl">
+            <p className="mb-3 text-sm font-semibold uppercase tracking-[0.16em] text-primary">Contact</p>
+            <h2 className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+              Have a project or technical question?
             </h2>
-            <p className="text-muted text-lg">
-              I'm currently looking for new opportunities. Feel free to reach out via email or connect with me on GitHub.
+            <p className="mt-4 max-w-xl leading-7 text-muted">
+              Email is the best way to get in touch. You can also explore my public work on GitHub.
             </p>
           </div>
-          
-          <div className="flex flex-col gap-4 w-full md:w-auto">
-             <a 
+
+          <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
+            <a
               href="mailto:std.shrijan@gmail.com"
-              className="px-8 py-4 bg-white text-black font-bold rounded-xl hover:bg-gray-200 transition-all flex items-center justify-center gap-3 group"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-primary px-5 py-3 font-semibold text-white transition-colors hover:bg-blue-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
             >
-              <Mail className="group-hover:scale-110 transition-transform" />
-              Email Me
+              <Mail size={18} aria-hidden="true" /> Email me
             </a>
-            <a 
+            <a
               href="https://github.com/CloudSnapManage"
               target="_blank"
-              rel="noreferrer"
-              className="px-8 py-4 bg-surface border border-white/10 text-white font-bold rounded-xl hover:bg-white/10 transition-all flex items-center justify-center gap-3 group"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-white/15 px-5 py-3 font-semibold text-white/85 transition-colors hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
             >
-              <Github className="group-hover:scale-110 transition-transform" />
-              Github
+              <Github size={18} aria-hidden="true" /> GitHub
             </a>
           </div>
         </div>
 
-        <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-white/5 text-sm text-muted">
-          <p>© 2026 Shrijan. All rights reserved.</p>
-          <a 
-            href="#/admin" 
-            className="mt-4 md:mt-0 opacity-20 hover:opacity-100 transition-opacity p-2"
-            title="Admin Access"
+        <div className="flex flex-col gap-2 border-t border-white/10 pt-6 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
+          <p>© {new Date().getFullYear()} Shrijan Paudel</p>
+          <a
+            href="#home"
+            className="w-fit rounded-sm transition-colors hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
           >
-            <Lock size={14} />
+            Back to top
+          </a>
+          <a
+            href="#/admin"
+            className="inline-flex w-fit items-center gap-1.5 rounded-sm text-white/40 transition-colors hover:text-white/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          >
+            <Lock size={13} aria-hidden="true" /> Admin
           </a>
         </div>
       </div>
