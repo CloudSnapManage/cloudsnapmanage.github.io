@@ -2,6 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import { useData } from '../contexts/DataContext';
 import { Lock, LogIn, ArrowLeft, Plus, Trash2, Save, LogOut, Settings, LayoutGrid, FolderGit2, Users, Layers, Search, Edit, X, Menu, Upload, Image as ImageIcon, Copy, Check, AlertTriangle, FileJson, Cloud, UserCircle } from 'lucide-react';
 import { Project, HeroData } from '../types';
+import { OPEN_SOURCE_FOCUS, TECH_STACK } from '../constants';
 
 interface AdminPanelProps {
   onBack: () => void;
@@ -270,7 +271,7 @@ const AdminDashboard: React.FC<{ onBack: () => void }> = ({ onBack }) => {
   };
 
   const handleCopyCode = () => {
-    const code = `import { Project, TechItem, HeroData, CustomSection, AdminCredentials } from './types';
+    const code = `import { Project, TechItem, HeroData, CustomSection, OpenSourceFocus, AdminCredentials } from './types';
 
 // =================================================================================
 // 🟢 HERO SECTION
@@ -292,26 +293,12 @@ export const OTHER_REPOS: Project[] = ${JSON.stringify(otherRepos, null, 2)};
 // =================================================================================
 export const CUSTOM_SECTIONS: CustomSection[] = ${JSON.stringify(customSections, null, 2)};
 
+export const OPEN_SOURCE_FOCUS: OpenSourceFocus = ${JSON.stringify(OPEN_SOURCE_FOCUS, null, 2)};
+
 // =================================================================================
 // 🟢 TECH STACK
 // =================================================================================
-export const TECH_STACK: TechItem[] = [
-  { name: "JavaScript", category: "Language" },
-  { name: "TypeScript", category: "Language" },
-  { name: "Python", category: "Language" },
-  { name: "React", category: "Frontend" },
-  { name: "Next.js", category: "Frontend" },
-  { name: "Tailwind CSS", category: "Frontend" },
-  { name: "Node.js", category: "Backend" },
-  { name: "Express", category: "Backend" },
-  { name: "Django", category: "Backend" },
-  { name: "PostgreSQL", category: "Database" },
-  { name: "MongoDB", category: "Database" },
-  { name: "Prisma", category: "Database" },
-  { name: "GraphQL", category: "Backend" },
-  { name: "Docker", category: "Tools" },
-  { name: "Git", category: "Tools" },
-];
+export const TECH_STACK: TechItem[] = ${JSON.stringify(TECH_STACK, null, 2)};
 
 // =================================================================================
 // 🟢 ADMIN USERS

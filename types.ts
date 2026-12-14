@@ -3,13 +3,22 @@ export interface Project {
   title: string;
   description: string;
   tags: string[];
+  category?: ProjectCategory;
   codeUrl?: string;
   demoUrl?: string;
   documentationUrl?: string;
   pypiUrl?: string;
   status?: string;
-  image: string;
+  image?: string;
 }
+
+export type ProjectCategory =
+  | 'Web Applications'
+  | 'Desktop Applications'
+  | 'Developer Tools'
+  | 'Linux & Open Source'
+  | 'AI & Automation'
+  | 'Experimental Projects';
 
 export interface SocialLink {
   name: string;
@@ -19,7 +28,7 @@ export interface SocialLink {
 
 export interface TechItem {
   name: string;
-  category: 'Language' | 'Frontend' | 'Backend' | 'Database' | 'Tools';
+  category: 'Languages' | 'Frontend' | 'Backend' | 'Databases' | 'AI & Automation' | 'Tools & Environment';
 }
 
 export interface CustomSection {
@@ -35,6 +44,13 @@ export interface HeroData {
   greeting: string;
   bio: string;
   image?: string;
+}
+
+export interface OpenSourceFocus {
+  title: string;
+  description: string;
+  areas: string[];
+  githubUrl: string;
 }
 
 export interface AdminCredentials {

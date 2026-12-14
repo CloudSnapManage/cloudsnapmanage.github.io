@@ -1,75 +1,92 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Cloud } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
+
+const navigation = [
+  { label: 'Home', href: '#home' },
+  { label: 'Stack', href: '#tech-stack' },
+  { label: 'Projects', href: '#projects' },
+  { label: 'Contact', href: '#contact' }
+];
 
 const Navbar: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
-    };
-    window.addEventListener('scroll', handleScroll);
+    const handleScroll = () => setIsScrolled(window.scrollY > 24);
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  useEffect(() => {
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setIsMenuOpen(false);
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, []);
+
+  const closeMenu = () => setIsMenuOpen(false);
+
   return (
-    <nav 
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled || isMenuOpen ? 'bg-background/80 backdrop-blur-md border-b border-white/5' : 'bg-transparent'
+    <header
+      className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-200 ${
+        isScrolled || isMenuOpen ? 'border-white/10 bg-background/95 backdrop-blur-md' : 'border-transparent bg-background/75'
       }`}
     >
-      <div className="container mx-auto px-6 h-20 flex items-center justify-between">
-        <a href="#" className="flex items-center gap-2 font-bold text-xl text-white tracking-tight">
-          <Cloud className="text-primary" />
-          <span>CloudSnapManage<span className="text-primary">.</span></span>
+      <nav aria-label="Main navigation" className="container mx-auto flex h-20 max-w-7xl items-center justify-between px-6">
+        <a
+          href="#home"
+          onClick={closeMenu}
+          className="rounded-sm text-lg font-semibold tracking-tight text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:text-xl"
+        >
+          Shrijan Paudel<span className="text-primary">.</span>
         </a>
 
-        {/* Desktop Nav */}
-        <div className="hidden md:flex items-center gap-8">
-          <a href="#home" className="text-sm font-medium text-white/70 hover:text-white transition-colors">Home</a>
-          <a href="#projects" className="text-sm font-medium text-white/70 hover:text-white transition-colors">Projects</a>
-          <a href="#contact" className="px-5 py-2.5 bg-white/5 hover:bg-white/10 text-white text-sm font-medium rounded-full border border-white/10 transition-all">
-            Get in Touch
-          </a>
+        <div className="hidden items-center gap-7 md:flex">
+          {navigation.map((item) => (
+            <a
+              key={item.href}
+              href={item.href}
+              className="rounded-sm text-sm font-medium text-white/65 transition-colors hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+            >
+              {item.label}
+            </a>
+          ))}
         </div>
 
-        {/* Mobile Toggle */}
-        <button 
-          className="md:hidden text-white"
-          onClick={() => setIsMenuOpen(!isMenuOpen)}
+        <button
+          type="button"
+          aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+          aria-expanded={isMenuOpen}
+          aria-controls="mobile-navigation"
+          onClick={() => setIsMenuOpen((open) => !open)}
+          className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-white/10 text-white transition-colors hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary md:hidden"
         >
-          {isMenuOpen ? <X /> : <Menu />}
+          {isMenuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
         </button>
-      </div>
+      </nav>
 
-      {/* Mobile Menu */}
-      {isMenuOpen && (
-        <div className="md:hidden absolute top-20 left-0 w-full bg-background border-b border-white/10 p-6 flex flex-col gap-6 shadow-2xl">
-          <a 
-            href="#home" 
-            onClick={() => setIsMenuOpen(false)}
-            className="text-lg font-medium text-white/80 hover:text-white"
-          >
-            Home
-          </a>
-          <a 
-            href="#projects" 
-            onClick={() => setIsMenuOpen(false)}
-            className="text-lg font-medium text-white/80 hover:text-white"
-          >
-            Projects
-          </a>
-          <a 
-            href="#contact" 
-            onClick={() => setIsMenuOpen(false)}
-            className="text-lg font-medium text-primary"
-          >
-            Contact
-          </a>
+      <div
+        id="mobile-navigation"
+        hidden={!isMenuOpen}
+        className="border-t border-white/10 bg-background px-6 py-3 md:hidden"
+      >
+        <div className="container mx-auto flex max-w-7xl flex-col">
+          {navigation.map((item) => (
+            <a
+              key={item.href}
+              href={item.href}
+              onClick={closeMenu}
+              className="rounded-md px-2 py-3 text-base font-medium text-white/75 transition-colors hover:bg-white/5 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-primary"
+            >
+              {item.label}
+            </a>
+          ))}
         </div>
-      )}
-    </nav>
+      </div>
+    </header>
   );
 };
 

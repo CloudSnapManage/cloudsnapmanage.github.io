@@ -1,13 +1,13 @@
-import { Project, TechItem, HeroData, CustomSection, AdminCredentials } from './types';
+import { Project, TechItem, HeroData, CustomSection, OpenSourceFocus, AdminCredentials } from './types';
 
 // =================================================================================
 // 🟢 HERO SECTION
 // =================================================================================
 export const HERO_CONTENT: HeroData = {
   "name": "Shrijan Paudel",
-  "title": "Available for hire",
-  "greeting": "Hi, I'm Shrijan",
-  "bio": "I' m a 17-year-old self-taught developer from Nepal, exploring the world of technology. I enjoy building projects, and I'm constantly experimenting, learning, and shaping ideas into products.",
+  "title": "Full-Stack Developer",
+  "greeting": "Building practical software, developer tools, and web experiences.",
+  "bio": "I’m Shrijan Paudel, a full-stack developer with around two years of experience building React-based applications across frontend and backend technologies. I work with JavaScript, TypeScript, Python, React, Next.js, Node.js, and practical AI integrations.",
   "image": "https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Me/Me%20(6).jpg"
 };
 
@@ -15,187 +15,128 @@ export const HERO_CONTENT: HeroData = {
 // 🟢 PROJECTS SECTION
 // =================================================================================
 export const PROJECTS: Project[] = [
-    {
-    "title": "Resolve Converter",
-    "description": "A high-performance PyQt6 desktop utility for Linux that solves DaVinci Resolve's free-tier codec limitations. Features seamless bidirectional batch conversion between MP4 (H.264/AAC) and MOV (MJPEG/PCM) with multi-threaded FFmpeg job scheduling, drag-and-drop support, and real-time progress tracking.",
-    "tags": [
-      "Python",
-      "PyQt6",
-      "FFmpeg",
-      "Linux",
-      "Wayland",
-      "Desktop App",
-      "Video Processing",
-      "PyPI"
-    ],
-    "codeUrl": "https://github.com/CloudSnapManage/resolveconverter",
-    "demoUrl": "https://pypi.org/project/resolveconverter/",
-    "image": "https://raw.githubusercontent.com/CloudSnapManage/resolveconverter/main/src/resolve_converter/assets/resolve-converter.svg"
-  },
-
-
   {
-    "title": "PyVerse",
-    "description": "PyVerse is an immersive 3D interactive journey to master Python. Travel through the Constellation of Code, unlocking nodes from Variables to Advanced Metaprogramming with an AI-powered tutor.",
-    "tags": [
-      "React",
-      "TypeScript",
-      "Vite",
-      "R3F",
-      "Three.js",
-      "Tailwind CSS",
-      "Gemini AI"
-    ],
-    "codeUrl": "https://github.com/CloudSnapManage/PyVerse",
-    "demoUrl": "https://cloudsnapmanage.github.io/PyVerse/",
-    "image": "https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/Pyverse-S1.png"
+    title: 'Resolve Converter',
+    description: 'A Linux desktop utility for batch conversion between MP4 and MOV using codec settings suited to DaVinci Resolve workflows. Built with PyQt6 and FFmpeg and distributed on PyPI.',
+    tags: ['Python', 'PyQt6', 'FFmpeg', 'Linux', 'Wayland'],
+    category: 'Desktop Applications',
+    codeUrl: 'https://github.com/CloudSnapManage/resolveconverter',
+    pypiUrl: 'https://pypi.org/project/resolveconverter/',
+    image: 'https://raw.githubusercontent.com/CloudSnapManage/resolveconverter/main/src/resolve_converter/assets/resolve-converter.svg'
   },
   {
-    "title": "Send Over P2P",
-    "description": "SendOver is a secure, direct peer-to-peer file transfer application running entirely in the browser. It enables users to share files of any size between devices without storing data on any intermediate servers.",
-    "tags": [
-      "React",
-      "TypeScript",
-      "Vite",
-      "P2P Protocol: PeerJS (WebRTC)",
-      "Tailwind CSS",
-      "Lucide React"
-    ],
-    "codeUrl": "https://github.com/CloudSnapManage/SendOver",
-    "demoUrl": "https://cloudsnapmanage.github.io/SendOver/",
-    "image": "https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/SendOver-S1.png"
-  },
-
-  {
-    "title": "DevLog | Log your development progress",
-    "description": "Dev Log is a simple and easy to use devlogging platform where users can log their development progress on several of their tasks.",
-    "tags": [
-      "TypeScript",
-      "Next.js",
-      "Tailwind CSS",
-      "Lexical Text Editor",
-      "DevLog"
-    ],
-    "codeUrl": "https://github.com/CloudSnapManage/DevLog",
-    "demoUrl": "https://cloudsnapmanage.github.io/DevLog",
-    "image": "https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/DevLog.png",
-    "status": "Alpha Testing Released"
-  },
-  
-  {
-    "title": "MorphoConvert",
-    "description": "MorphoConvert is a modern, full-stack web application designed to make file conversion effortless. With a sleek user interface and powerful serverless backend, users can drag and drop files to convert images, audio, video, and documents instantly.",
-    "tags": [
-      "React",
-      "TypeScript",
-      "Vite",
-      "Tailwind",
-      "Axios",
-      "FFmpeg",
-      "Sharp"
-    ],
-    "status": "Under Development!",
-    "codeUrl": "#",
-    "demoUrl": "#",
-    "image": "https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/Morphoconvert-S1.png"
+    title: 'Send Over',
+    description: 'A browser-based file transfer app that connects devices directly using WebRTC through PeerJS, without routing file contents through a storage service.',
+    tags: ['React', 'TypeScript', 'WebRTC', 'PeerJS', 'Tailwind CSS'],
+    category: 'Web Applications',
+    codeUrl: 'https://github.com/CloudSnapManage/SendOver',
+    demoUrl: 'https://cloudsnapmanage.github.io/SendOver/',
+    image: 'https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/SendOver-S1.png'
   },
   {
-    "title": "ScribbleCraft",
-    "description": "Transform your typed text into beautiful, realistic handwriting. This web application provides a real-time canvas that converts your input from a rich text editor into elegant, customizable handwriting.",
-    "tags": [
-      "Next.js",
-      "TypeScript",
-      "Tailwind",
-      "ShadCN UI",
-      "jsPDF",
-      "Lucide React"
-    ],
-    "codeUrl": "https://github.com/CloudSnapManage/scribblecraft",
-    "demoUrl": "https://cloudsnapmanage.github.io/ScribbleCraft/",
-    "image": "https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/ScribbleCraft-S1.png"
+    title: 'DevLog',
+    description: 'A developer-focused application for recording progress across projects and tasks, built with Next.js, TypeScript, and Lexical. The project is in alpha testing.',
+    tags: ['Next.js', 'TypeScript', 'Lexical', 'Tailwind CSS'],
+    category: 'Web Applications',
+    codeUrl: 'https://github.com/CloudSnapManage/DevLog',
+    demoUrl: 'https://cloudsnapmanage.github.io/DevLog',
+    image: 'https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/DevLog.png',
+    status: 'Alpha'
   },
   {
-    "title": "ReadmePro",
-    "description": "Create beautiful, professional README.md files in minutes. Features a live preview, pre-built sections, drag-and-drop reordering, custom sections, theming, and one-click export to Markdown or PDF.",
-    "tags": [
-      "Next.js",
-      "React",
-      "Tailwind",
-      "ShadCN UI",
-      "TypeScript",
-      "Markdown"
-    ],
-    "codeUrl": "https://github.com/CloudSnapManage/ReadmePro",
-    "demoUrl": "https://cloudsnapmanage.github.io/ReadmePro/",
-    "image": "https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/ReadmePro-S1.png",
-    "status": "Live"
-  },
-
-
-  
-  {
-    "title": "VIBE",
-    "description": "A macOS-inspired web dashboard that functions like a desktop environment. Includes sticky notes, note-taking, search functionality, quick website access, and customizable UI.",
-    "tags": [
-      "Next.js",
-      "React 18",
-      "Tailwind",
-      "Radix UI",
-      "Firebase",
-      "Genkit AI"
-    ],
-    "codeUrl": "https://github.com/CloudSnapManage/vibe",
-    "demoUrl": "https://cloudsnapmanage.github.io/VIBE/",
-    "image": "https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/Vibe-S1.png",
-    "status": "Live"
+    title: 'Second Brain',
+    description: 'An experimental Linux-oriented assistant for Obsidian note workflows, semantic search, and voice interaction. It combines local processing with integrations that may use external AI services.',
+    tags: ['Python', 'CLI', 'Obsidian', 'Semantic Search', 'Voice', 'Omarchy'],
+    category: 'AI & Automation',
+    codeUrl: 'https://github.com/CloudSnapManage/secondbrain',
+    status: 'Experimental'
   },
   {
-    "title": "LyricLand",
-    "description": "A sleek web application for music lovers. Instantly search for song lyrics and save your favorites to a personal library displayed as a virtual bookshelf. Includes YouTube links and offline download.",
-    "tags": [
-      "Next.js",
-      "React",
-      "Tailwind",
-      "ShadCN UI",
-      "TypeScript",
-      "Lucide React"
-    ],
-    "codeUrl": "https://github.com/CloudSnapManage/lyricland",
-    "demoUrl": "https://cloudsnapmanage.github.io/lyricland/",
-    "image": "https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/Lyricland-S1.png",
-    "status": "Live"
+    title: 'ytcli',
+    description: 'A keyboard-driven terminal client for YouTube and YouTube Music, with mpv playback, yt-dlp search and downloads, queues, and playlist import/export.',
+    tags: ['Python', 'Textual', 'mpv', 'yt-dlp', 'FFmpeg', 'Linux'],
+    category: 'Developer Tools',
+    codeUrl: 'https://github.com/CloudSnapManage/ytcli',
+    pypiUrl: 'https://pypi.org/project/ytcli-tui/',
+    image: 'https://raw.githubusercontent.com/CloudSnapManage/ytcli/main/assets/mainui.png',
+    status: 'Released'
   },
   {
-    "title": "Book Verse",
-    "description": "A modern, personal web application that lets you manage your entire media library with ease. Search for books, movies, anime, and K-dramas, add them to your collection, and track your progress.",
-    "tags": [
-      "Next.js",
-      "React",
-      "Tailwind",
-      "ShadCN UI",
-      "Zod",
-      "Recharts",
-      "Axios"
-    ],
-    "codeUrl": "https://github.com/CloudSnapManage/BookVerse",
-    "demoUrl": "https://cloudsnapmanage.github.io/BookVerse/",
-    "image": "https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/BookVerse-S1.png",
-    "status": "Live"
+    title: 'PyVerse',
+    description: 'A 3D Python-learning game with interactive lessons and an optional Gemini-powered tutor, built with React Three Fiber and Three.js.',
+    tags: ['React', 'TypeScript', 'React Three Fiber', 'Three.js', 'Gemini AI'],
+    category: 'Experimental Projects',
+    codeUrl: 'https://github.com/CloudSnapManage/PyVerse',
+    demoUrl: 'https://cloudsnapmanage.github.io/PyVerse/',
+    image: 'https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/Pyverse-S1.png'
   },
   {
-    "title": "MoeStation 95 | Narrative Archive Hub",
-    "description": "MoeStation 95 is a curated personal blogging platform and digital sanctuary inspired by 1990s Japanese lo-fi aesthetics, CRT-era UI, and synthwave culture. It serves as a narrative bridge between nostalgic retro-tech and modern web performance.\n\n",
-    "tags": [
-      "React",
-      "Lucide React",
-      "TypeScript"
-    ],
-    "codeUrl": "https://github.com/CloudSnapManage/MoeStation-95",
-    "demoUrl": "https://cloudsnapmanage.github.io/MoeStation-95/",
-    "image": "https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/Moestation95.png",
-    "status": "Live"
+    title: 'MorphoConvert',
+    description: 'A file-conversion web project using React and TypeScript. It is still under development; a public demo is not listed.',
+    tags: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
+    category: 'Web Applications',
+    codeUrl: 'https://github.com/CloudSnapManage/morphoconvert',
+    image: 'https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/Morphoconvert-S1.png',
+    status: 'Under development'
+  },
+  {
+    title: 'ReadmePro',
+    description: 'A README editor with a live Markdown preview, reusable and custom sections, drag-and-drop ordering, and Markdown or PDF export.',
+    tags: ['Next.js', 'TypeScript', 'Markdown', 'Tailwind CSS', 'jsPDF'],
+    category: 'Developer Tools',
+    codeUrl: 'https://github.com/CloudSnapManage/ReadmePro',
+    demoUrl: 'https://cloudsnapmanage.github.io/ReadmePro/',
+    image: 'https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/ReadmePro-S1.png',
+    status: 'Live'
+  },
+  {
+    title: 'VIBE',
+    description: 'A browser-based, macOS-inspired desktop environment with a menu bar, searchable Finder window, application dock, and system controls.',
+    tags: ['Next.js', 'React', 'TypeScript', 'Firebase', 'Genkit'],
+    category: 'Web Applications',
+    codeUrl: 'https://github.com/CloudSnapManage/VIBE',
+    demoUrl: 'https://cloudsnapmanage.github.io/VIBE/',
+    image: 'https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/Vibe-S1.png',
+    status: 'Live'
+  },
+  {
+    title: 'ScribbleCraft',
+    description: 'A handwriting simulator that turns rich-text input into customizable, multi-page handwritten layouts, with PNG and PDF export.',
+    tags: ['Next.js', 'TypeScript', 'Canvas', 'jsPDF', 'Tailwind CSS'],
+    category: 'Web Applications',
+    codeUrl: 'https://github.com/CloudSnapManage/ScribbleCraft',
+    demoUrl: 'https://cloudsnapmanage.github.io/ScribbleCraft/',
+    image: 'https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/ScribbleCraft-S1.png'
+  },
+  {
+    title: 'LyricLand',
+    description: 'A lyrics search and personal library app. It fetches lyrics from LRCLIB, saves favorites in the browser, and provides YouTube search and text download links.',
+    tags: ['Next.js', 'TypeScript', 'LRCLIB API', 'Local Storage', 'Tailwind CSS'],
+    category: 'Web Applications',
+    codeUrl: 'https://github.com/CloudSnapManage/lyricland',
+    demoUrl: 'https://cloudsnapmanage.github.io/lyricland/',
+    image: 'https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/Lyricland-S1.png',
+    status: 'Live'
+  },
+  {
+    title: 'BookVerse',
+    description: 'A personal library for books, movies, anime, and K-dramas, with search, progress tracking, notes, ratings, and a filterable dashboard.',
+    tags: ['Next.js', 'TypeScript', 'Zod', 'Local Storage', 'Tailwind CSS'],
+    category: 'Web Applications',
+    codeUrl: 'https://github.com/CloudSnapManage/BookVerse',
+    demoUrl: 'https://cloudsnapmanage.github.io/BookVerse/',
+    image: 'https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/BookVerse-S1.png',
+    status: 'Live'
+  },
+  {
+    title: 'MoeStation 95',
+    description: 'A personal archive and blogging project presented through a retro-inspired interface, with Markdown content, themed views, and a media gallery.',
+    tags: ['React', 'TypeScript', 'React Router', 'Tailwind CSS'],
+    category: 'Experimental Projects',
+    codeUrl: 'https://github.com/CloudSnapManage/MoeStation-95',
+    image: 'https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/Moestation95.png',
+    status: 'Personal archive'
   }
-
 ];
 // =================================================================================
 // 🟢 REPOSITORIES SECTION
@@ -203,13 +144,14 @@ export const PROJECTS: Project[] = [
 export const OTHER_REPOS: Project[] = [
   {
     "title": "Linux Mint Customization",
-    "description": "A personal reference for transforming the Cinnamon desktop environment into a modern, macOS-inspired workspace, complete with themes, icons, and tools.",
+    "description": "A documented personal reference for customizing the Linux Mint Cinnamon desktop with themes, icons, and desktop tools.",
     "tags": [
       "Linux Mint",
       "Cinnamon DE",
       "GTK Themes",
       "Plank Dock"
     ],
+    "category": "Linux & Open Source",
     "codeUrl": "https://github.com/CloudSnapManage/linux-mint-customization",
     "image": "https://raw.githubusercontent.com/CloudSnapManage/linux-mint-customization/refs/heads/main/images/screenshot.png",
     "demoUrl": "https://cloudsnapmanage.github.io/linux-mint-customization/",
@@ -225,25 +167,38 @@ export const OTHER_REPOS: Project[] = [
 // =================================================================================
 export const CUSTOM_SECTIONS: CustomSection[] = [];
 
+export const OPEN_SOURCE_FOCUS: OpenSourceFocus = {
+  title: 'Linux, open source & developer tools',
+  description: 'I explore Arch-based Linux systems, including Omarchy, and build small utilities around everyday desktop and development workflows. I’m interested in learning from open-source communities and contributing where useful; this is an area of interest, not a claim of accepted contributions.',
+  areas: ['Arch Linux & Omarchy', 'Linux desktop workflows', 'Developer-focused utilities', 'Small, practical software'],
+  githubUrl: 'https://github.com/CloudSnapManage'
+};
+
 // =================================================================================
 // 🟢 TECH STACK
 // =================================================================================
 export const TECH_STACK: TechItem[] = [
-  { name: "JavaScript", category: "Language" },
-  { name: "TypeScript", category: "Language" },
-  { name: "Python", category: "Language" },
-  { name: "React", category: "Frontend" },
-  { name: "Next.js", category: "Frontend" },
-  { name: "Tailwind CSS", category: "Frontend" },
-  { name: "Node.js", category: "Backend" },
-  { name: "Express", category: "Backend" },
-  { name: "Django", category: "Backend" },
-  { name: "PostgreSQL", category: "Database" },
-  { name: "MongoDB", category: "Database" },
-  { name: "Prisma", category: "Database" },
-  { name: "GraphQL", category: "Backend" },
-  { name: "Docker", category: "Tools" },
-  { name: "Git", category: "Tools" },
+  { name: 'JavaScript', category: 'Languages' },
+  { name: 'TypeScript', category: 'Languages' },
+  { name: 'Python', category: 'Languages' },
+  { name: 'React', category: 'Frontend' },
+  { name: 'Next.js', category: 'Frontend' },
+  { name: 'Tailwind CSS', category: 'Frontend' },
+  { name: 'Node.js', category: 'Backend' },
+  { name: 'Express.js', category: 'Backend' },
+  { name: 'REST APIs', category: 'Backend' },
+  { name: 'PostgreSQL', category: 'Databases' },
+  { name: 'MongoDB', category: 'Databases' },
+  { name: 'SQLite', category: 'Databases' },
+  { name: 'Firebase', category: 'Databases' },
+  { name: 'AI API integrations', category: 'AI & Automation' },
+  { name: 'Local LLM workflows', category: 'AI & Automation' },
+  { name: 'Git', category: 'Tools & Environment' },
+  { name: 'GitHub', category: 'Tools & Environment' },
+  { name: 'Docker', category: 'Tools & Environment' },
+  { name: 'Bash', category: 'Tools & Environment' },
+  { name: 'Linux', category: 'Tools & Environment' },
+  { name: 'Arch Linux / Omarchy', category: 'Tools & Environment' },
 ];
 
 // =================================================================================
