@@ -91,12 +91,13 @@ export const PROJECTS: Project[] = [
   },
   {
     title: 'VIBE',
-    description: 'A Next.js starter application. Its repository documentation does not currently describe additional product functionality.',
-    tags: ['Next.js', 'TypeScript'],
-    category: 'Experimental Projects',
+    description: 'A browser-based, macOS-inspired desktop environment with a menu bar, searchable Finder window, application dock, and system controls.',
+    tags: ['Next.js', 'React', 'TypeScript', 'Firebase', 'Genkit'],
+    category: 'Web Applications',
     codeUrl: 'https://github.com/CloudSnapManage/VIBE',
     demoUrl: 'https://cloudsnapmanage.github.io/VIBE/',
-    image: 'https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/Vibe-S1.png'
+    image: 'https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/Vibe-S1.png',
+    status: 'Live'
   },
   {
     title: 'ScribbleCraft',
@@ -133,7 +134,6 @@ export const PROJECTS: Project[] = [
     tags: ['React', 'TypeScript', 'React Router', 'Tailwind CSS'],
     category: 'Experimental Projects',
     codeUrl: 'https://github.com/CloudSnapManage/MoeStation-95',
-    demoUrl: 'https://cloudsnapmanage.github.io/MoeStation-95/',
     image: 'https://raw.githubusercontent.com/CloudSnapManage/site-images-cloudsnapmanage/refs/heads/master/Screenshots/Moestation95.png',
     status: 'Personal archive'
   }
@@ -190,6 +190,7 @@ export const TECH_STACK: TechItem[] = [
   { name: 'PostgreSQL', category: 'Databases' },
   { name: 'MongoDB', category: 'Databases' },
   { name: 'SQLite', category: 'Databases' },
+  { name: 'Firebase', category: 'Databases' },
   { name: 'AI API integrations', category: 'AI & Automation' },
   { name: 'Local LLM workflows', category: 'AI & Automation' },
   { name: 'Git', category: 'Tools & Environment' },
